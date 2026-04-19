@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG CMakeFiles/cir3_projet.dir/main.c.o CMakeFiles/cir3_projet.dir/amp.c.o CMakeFiles/cir3_projet.dir/ams.c.o CMakeFiles/cir3_projet.dir/frame.c.o CMakeFiles/cir3_projet.dir/usb.c.o CMakeFiles/cir3_projet.dir/autotests.c.o -o cir3_projet 
